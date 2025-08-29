@@ -6,10 +6,10 @@ Commençons par la première semaine, mais avant celà...
 - En binômes, chasser sur internet les avantages et inconvénients du `Pair Programming` - 5'
 - Partage collectif - 5'
 
-![Kim pair programming](img/kim.png)
+![Kim pair programming](img/kim.webp)
 
 #### C'est quoi "réellement" le `Pair Programming` - 15'
-[![Pair Programming explained](img/pair-programming-explained.png)](https://youtu.be/ET3Q6zNK3Io)
+[![Pair Programming explained](img/pair-programming-explained.webp)](https://youtu.be/ET3Q6zNK3Io)
 
 - Qu'est-ce que vous avez vu ?
 - Qu'est-ce que vous en pensez ?
@@ -74,19 +74,19 @@ The Different Styles of Pair Programming (more details [here](https://www.drovio
 [The Costs and Benefits of Pair Programming Alistair Cockburn & Laurie Williams](https://www.researchgate.net/publication/2333697_The_Costs_and_Benefits_of_Pair_Programming)
 - The development cost is approximately `15% higher`
 
-![Development cost](img/costs.png)
+![Development cost](img/costs.webp)
 
 > BUT repaid in :
 
 - Shorter and less expensive testing
 - Higher quality assurance
 
-![Lines of code](img/test-cases.png)
+![Lines of code](img/test-cases.webp)
 
 - Less complex code / better code quality
 - Less field support
 
-![Lines of code](img/lines-of-code.png)
+![Lines of code](img/lines-of-code.webp)
 
 #### Best Practices
 - Take notes
@@ -118,7 +118,7 @@ En **pair** :
 > Débrief général en fin de session
 
 ### Prendre du recul sur la pratique #continuous-improvement
-![Reflect](img/reflect.png)
+![Reflect](img/reflect.webp)
 
 ### Conclusion
 - What did you do faster than usual in pair ?

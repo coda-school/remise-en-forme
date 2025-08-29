@@ -1,5 +1,5 @@
 ## Remise en forme - Code Katas
-
+![Remise en forme](img/remise-en-forme.webp)
 
 ### Cadre
 - **Respect mutuel** : Chacun·e a le droit de s’exprimer librement, sans interruption ni discrimination.

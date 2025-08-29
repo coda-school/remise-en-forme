@@ -19,14 +19,14 @@ Avant de vous lancer, à votre avis comment travailler efficacement en groupe de
 
 Et si on utilisait le `Mob Programming` ?
 
-[![Pair Programming explained](img/a-day-of-mob-programming.png)](https://youtu.be/dVqUcNKVbYg)
+[![Pair Programming explained](img/a-day-of-mob-programming.webp)](https://youtu.be/dVqUcNKVbYg)
 
 - What did you see?
 - What do you think about it?
 - What about the roles?
 - What about meetings?
 
-![All the brilliant minds](img/brilliant-minds.png)
+![All the brilliant minds](img/brilliant-minds.webp)
 
 > No delays, a real flow
 
@@ -45,19 +45,19 @@ Et si on utilisait le `Mob Programming` ?
         - Spending much less time in `code reviews` later on
 - On-board new joiners on your team standards
 
-![working-effectively-with-pair-mob-programming.png](img/working-effectively-with-pair-mob-programming.png)
+![working-effectively-with-pair-mob-programming.webp](img/working-effectively-with-pair-mob-programming.webp)
 
 ### Mob roles
 Use [mobtime](https://mobti.me/) and configure below roles :
 * Turn Duration : `5 minutes`
 * Create the roles presented below
 
-![mob config](img/mob-config.png)
+![mob config](img/mob-config.webp)
 
-![Driver](img/driver.png) 
-![Navigator](img/navigator.png)
-![Scribe](img/scribe.png)
-![Architect](img/architect.png)
+![Driver](img/driver.webp) 
+![Navigator](img/navigator.webp)
+![Scribe](img/scribe.webp)
+![Architect](img/architect.webp)
 
 </details>
 
@@ -70,7 +70,7 @@ Maintenant, vous êtes prêt à y aller :
   - Quelle est la place des tests dans ce processus ?
 
 ### Prendre du recul sur la pratique #continuous-improvement
-![Reflect](img/reflect.png)
+![Reflect](img/reflect.webp)
 
 ### Conclusion
 Sur post-it, faire 1 tweet résumant ce que vous avez appris aujourd'hui.
