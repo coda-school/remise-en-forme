@@ -65,6 +65,7 @@ Prendre connaissance du code disponible dans le dossier `proposed-solution/week0
 - Analyse comportementale de code
 - Pyramide de tests
 - Refactorings automatisés / génération de code (Generate Code From Usage)
+- Changelog / Versioning sémantique / [git-cliff](https://git-cliff.org/)
 
 ### Conclusion
 Chacun·e écrit une phrase commençant par :
